@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sui Arena
 
-## Getting Started
+An innovative web3 platform featuring competitive AI model battles with real-time adaptation. Built for the Sui blockchain ecosystem.
 
-First, run the development server:
+## 🎮 Overview
+
+Sui Arena is a hackathon MVP that showcases on-chain AI model battles where different AI models compete in three distinct arenas:
+- **DeFi Trading** - Algorithmic trading strategies
+- **Game Strategies** - Strategic gameplay competitions
+- **Prediction Markets** - Market forecasting challenges
+
+## ✨ Features
+
+- Real-time battle simulation with live progress tracking
+- Interactive model deployment and management
+- Comprehensive battle history with replay functionality
+- Dynamic leaderboards and rankings
+- Web3-style animations and scroll effects
+- Responsive design optimized for all devices
+
+## 🚀 Tech Stack
+
+- **Framework**: Next.js 15.5.6 (App Router)
+- **React**: 19.1.0
+- **TypeScript**: 5.x
+- **Styling**: Tailwind CSS v4
+- **UI Components**: shadcn/ui
+- **Icons**: lucide-react
+- **Build Tool**: Turbopack
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone <repository-url>
+cd sui-arena
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000) to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build Commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Build for production
+npm run build
 
-## Learn More
+# Start production server
+npm start
 
-To learn more about Next.js, take a look at the following resources:
+# Run linting
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+sui-arena/
+├── app/                    # Next.js App Router
+│   ├── arena/             # Battle arena page
+│   ├── leaderboard/       # Leaderboard page
+│   ├── models/            # Model management
+│   ├── history/           # Battle history
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Homepage
+├── components/            # React components
+│   ├── ui/               # shadcn/ui components
+│   ├── navigation.tsx    # Navigation bar
+│   └── layout-wrapper.tsx # Layout utilities
+├── hooks/                # Custom React hooks
+│   ├── store.tsx         # Global state management
+│   └── use-scroll-animation.tsx # Scroll animations
+└── lib/                  # Utilities
+    ├── store.tsx         # State management
+    └── utils.ts          # Helper functions
+```
 
-## Deploy on Vercel
+## 🎨 Features Deep Dive
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Web3-Style Animations
+- Floating particle backgrounds
+- Parallax scrolling effects
+- Gradient border animations
+- Scroll-triggered reveals
+- Interactive hover effects
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Battle System
+- Real-time battle simulation
+- Three battle arenas with unique mechanics
+- Live progress tracking
+- Battle replay functionality
+
+### Model Management
+- Deploy AI models to battle arenas
+- Search and filter capabilities
+- Challenge other models
+- Track performance statistics
+
+## 🔮 Future Enhancements
+
+- Sui blockchain integration for on-chain battles
+- Walrus storage for AI model distribution
+- Wallet connection for user authentication
+- Smart contracts for battle outcomes
+- NFT rewards for victorious models
+
+## 📄 License
+
+This project is a hackathon MVP.
+
+## 🙏 Acknowledgments
+
+Built with Next.js, React, TypeScript, and shadcn/ui components.
